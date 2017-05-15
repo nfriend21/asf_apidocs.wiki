@@ -26,4 +26,14 @@ if the request is successful you result should be json data resembling this.
   }
 }
 ```
+
 you will need to provide the secret and secret_id values from this result as parameters for each subsequent request. 
+
+
+```bash
+curl -i \
+    -X GET \
+    -H "Accept: application/json" \
+    -H "Content-Type: application/json" \
+    http://www.artstorefronts.com/api/v1/websites/402/orders?secret=UQdXdxAcT3TluA7afbs0sBg7uZewM6xr5m-xhsCBpG8&secret_id=77762514a5582b13
+```
