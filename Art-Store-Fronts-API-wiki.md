@@ -3,6 +3,8 @@ see also http://apidocs.artstorefronts.com/
 
 ## authentication
 
+before making calls to the API you must first secure an authentication token.
+request an authentication token by posting your username and password to /api/v1/authentication_token.
 
 ```bash
 curl -i \
@@ -10,9 +12,10 @@ curl -i \
     -H "Accept: application/json" \
     -H "Content-Type: application/json" \
     -d '{"username":"<your-username>", "password":"<your-password>"}' \
-    http://www.lvh.me:3000/api/v1/authentication_token
+    http://www.artstorefronts.com/api/v1/authentication_token
 ```
 
+if the request is successful you result should be json data resembling this.
 
 ```bash
 {
