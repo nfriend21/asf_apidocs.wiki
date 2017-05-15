@@ -26,3 +26,4 @@ if the request is successful you result should be json data resembling this.
   }
 }
 ```
+you will need to provide the secret and secret_id values from this result as parameters for each subsequent request. 
