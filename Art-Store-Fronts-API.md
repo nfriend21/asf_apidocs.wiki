@@ -1,6 +1,3 @@
-
-see also http://apidocs.artstorefronts.com/
-
 ## authentication
 
 before making calls to the API you must first secure an authentication token.
@@ -37,3 +34,5 @@ curl -i \
     -H "Content-Type: application/json" \
     http://www.artstorefronts.com/api/v1/websites/402/orders?secret=UQdXdxAcT3TluA7afbs0sBg7uZewM6xr5m-xhsCBpG8&secret_id=77762514a5582b13
 ```
+
+see http://apidocs.artstorefronts.com/ for more detailed documentation
