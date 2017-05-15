@@ -1,4 +1,4 @@
-## authentication
+## Authentication
 
 before making calls to the API you must first secure an authentication token.
 request an authentication token by posting your username and password to /api/v1/authentication_token.
