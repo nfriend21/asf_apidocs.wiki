@@ -1,7 +1,7 @@
 ## Authentication
 
 before querying the API you must first secure an authentication token.
-request an authentication token by posting your username and password to /api/v1/authentication_token.
+request an authentication token by posting your Art Storefronts username and password (from your user account) to /api/v1/authentication_token.
 
 ```bash
 curl -i \
