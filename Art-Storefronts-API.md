@@ -1,10 +1,12 @@
 ## Webhooks
 
-Art Storefronts allows you to subscribe to automatic order notifications via webhooks.  You can set up a webhook within the Site Manager of your ASF Website, in the Integrations section.
+Art Storefronts allows you to subscribe to automatic order notifications via webhooks.  You can set up a webhook within the Site Manager of your ASF Website, in the Integrations section. 
 
 There, you will want to enter in the URL that you would like the notifications to be sent to.  Once you do this, upon receiving your next order, you will receive a notification with JSON data to the specified URL.  
 
-The JSON data that you receive will exactly replicate the JSON file that you are currently able to download in the Orders section, when exporting orders as JSON.  If you would like to see the most recent example of the JSON data that you can expect to receive, please go export a file as JSON within the Orders section of your site manager.
+It is important to note that you will receive webhooks for orders created within that specific website only.  If you are an ASF Fulfillment Vendor, you will receive those orders as well and there is nothing else you will need to do.  However, if you have ASF "Controlled" Websites (formerly known as "child websites"), you will need to enter go to the Integrations section for each of those individual websites, and enter in the desired webhook URL.
+
+The JSON data that you receive in a webhook will exactly replicate the JSON file that you are currently able to download in the Orders section, when exporting orders as JSON.  If you would like to see the most recent example of the JSON data that you can expect to receive, please go export a file as JSON within the Orders section of your site manager.
 
 ## Authentication
 
