@@ -21,7 +21,7 @@ curl -i \
     -H "Accept: application/json" \
     -H "Content-Type: application/json" \
     -d '{"username":"<your-username>", "password":"<your-password>"}' \
-    http://www.artstorefronts.com/api/v1/authentication_token
+    https://www.artstorefronts.com/api/v1/authentication_token
 ```
 
 if the request is successful you result should be json data resembling this.
@@ -44,7 +44,7 @@ curl -i \
     -X GET \
     -H "Accept: application/json" \
     -H "Content-Type: application/json" \
-    http://www.artstorefronts.com/api/v1/websites/402/orders?secret=UQdXdxAcT3TluA7afbs0sBg7uZewM6xr5m-xhsCBpG8&secret_id=77762514a5582b13
+    https://www.artstorefronts.com/api/v1/websites/402/orders?secret=UQdXdxAcT3TluA7afbs0sBg7uZewM6xr5m-xhsCBpG8&secret_id=77762514a5582b13
 ```
 
 see http://apidocs.artstorefronts.com/ for more detailed documentation
